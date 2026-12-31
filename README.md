@@ -1,6 +1,6 @@
 # Bilayer Rydberg Atom Lattices
 
-This project investigates the ground-state phase diagram of a Bilayer of Rydberg atoms, interacting via van der Waals interactions.
+This project investigates the ground-state phase diagram of a Bilayer of Rydberg atoms, interacting via density-density van der Waals interactions.
 
 ## Physical model
 
